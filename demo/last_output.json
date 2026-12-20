@@ -1,0 +1,6 @@
+{
+  "positive": "vintage café in Istanbul, golden hour sunset, warm amber lighting streaming through windows, ornate Turkish architecture, wooden tables and chairs, traditional coffee cups, bustling atmosphere, cobblestone streets, historic buildings, cozy ambiance",
+  "negative": "modern elements, harsh shadows, cold blue tones, empty space, overexposed, blurry, low quality",
+  "cfg": 7.5,
+  "steps": 40
+}
