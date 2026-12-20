@@ -1,0 +1,6 @@
+{
+  "positive": "cyberpunk street in rain at night, neon signs reflecting on wet pavement, holographic advertisements glowing through misty raindrops, futuristic cityscape with towering buildings, cinematic lighting with dramatic shadows and vibrant colors, atmospheric fog, detailed urban environment, photorealistic, high quality",
+  "negative": "blurry, low resolution, distorted perspective, oversaturated, watermark, text, ugly, deformed, poorly drawn, bad anatomy, extra limbs, cropped",
+  "cfg": 7.5,
+  "steps": 30
+}
