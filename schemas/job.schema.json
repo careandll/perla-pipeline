@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Job Schema for Prompt Pipeline",
+  "type": "object",
+  "required": ["job_id", "subject", "positive_prompt", "negative_prompt", "camera_lock", "qa_checks"],
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "description": "Unique identifier for the job"
+    },
+    "subject": {
+      "type": "string",
+      "description": "Subject description for image generation"
+    },
+    "positive_prompt": {
+      "type": "string",
+      "description": "Positive prompt for Stable Diffusion / ComfyUI"
+    },
+    "negative_prompt": {
+      "type": "string",
+      "description": "Negative prompt with eye/anatomy constraints and forbidden tokens"
+    },
+    "camera_lock": {
+      "type": "object",
+      "properties": {
+        "angle": {"type": "number"},
+        "zoom": {"type": "number"}
+      }
+    }
+  },
+  "qa_checks": {
+    "type": "array",
+    "items": {
+      "type": "object",
+      "properties": {
+        "check_name": {"type": "string"},
+        "threshold": {"type": "number"}
+      }
+    }
+  }
+}
